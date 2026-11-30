@@ -1,0 +1,63 @@
+{
+  "class_names": [
+    "bacterial_leaf_blight",
+    "bacterial_leaf_streak",
+    "bacterial_panicle_blight",
+    "blast",
+    "brown_spot",
+    "dead_heart",
+    "downy_mildew",
+    "hispa",
+    "normal",
+    "tungro"
+  ],
+  "label_to_idx": {
+    "bacterial_leaf_blight": 0,
+    "bacterial_leaf_streak": 1,
+    "bacterial_panicle_blight": 2,
+    "blast": 3,
+    "brown_spot": 4,
+    "dead_heart": 5,
+    "downy_mildew": 6,
+    "hispa": 7,
+    "normal": 8,
+    "tungro": 9
+  },
+  "idx_to_label": {
+    "0": "bacterial_leaf_blight",
+    "1": "bacterial_leaf_streak",
+    "2": "bacterial_panicle_blight",
+    "3": "blast",
+    "4": "brown_spot",
+    "5": "dead_heart",
+    "6": "downy_mildew",
+    "7": "hispa",
+    "8": "normal",
+    "9": "tungro"
+  },
+  "class_weights_train": [
+    2.044636678200692,
+    3.395977011494253,
+    2.800473933649289,
+    0.5926780341023069,
+    1.1128060263653483,
+    0.6959952885747939,
+    1.9122977346278318,
+    0.6862950058072009,
+    0.559564393939394,
+    0.9349683544303797
+  ],
+  "dedup_info": {
+    "method": "imagehash.phash",
+    "hamming_threshold": 5,
+    "original_count": 10407,
+    "corrupt_count": 0,
+    "removed_near_duplicates": 1965,
+    "clean_count": 8442
+  },
+  "split_counts": {
+    "train": 5909,
+    "test": 1267,
+    "val": 1266
+  }
+}
